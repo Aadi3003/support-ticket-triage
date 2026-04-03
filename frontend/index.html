@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support Ticket Triage</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>AI-Powered Support Ticket Triage</h1>
+    <p class="subtitle">Submit a support ticket and view the analysis.</p>
+
+    <section class="card">
+      <h2>Submit Ticket</h2>
+      <textarea id="ticketMessage" placeholder="Describe your issue here..."></textarea>
+      <button id="submitBtn">Analyze Ticket</button>
+      <p id="loadingMessage" class="info hidden">Analyzing ticket...</p>
+      <p id="errorMessage" class="error hidden"></p>
+    </section>
+
+    <section class="card">
+      <h2>Analysis Result</h2>
+      <div id="resultPanel">
+        <p>No result yet.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Previous Tickets</h2>
+      <div id="ticketsList">
+        <p>Loading tickets...</p>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
